@@ -19,6 +19,7 @@ server:
   port: 8082
 
 springdoc:
+  default-produces-media-type: application/json
   open-api:
     info:
       title: Octsoc Customers API
