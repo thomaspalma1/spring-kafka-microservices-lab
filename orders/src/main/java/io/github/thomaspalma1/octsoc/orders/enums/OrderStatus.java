@@ -1,6 +1,6 @@
 package io.github.thomaspalma1.octsoc.orders.enums;
 
-public enum StatusOrder {
+public enum OrderStatus {
 
     PLACED,
     PAID,
