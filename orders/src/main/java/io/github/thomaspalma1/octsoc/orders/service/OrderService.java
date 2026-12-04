@@ -11,7 +11,7 @@ import lombok.RequiredArgsConstructor;
 @RequiredArgsConstructor 
 public class OrderService {
     
-    private final OrderRepository repository;
+    private final OrderRepository orderRepository;
     private final OrderItemRepository orderItemRepository;
     private final OrderValidator validator;
 }

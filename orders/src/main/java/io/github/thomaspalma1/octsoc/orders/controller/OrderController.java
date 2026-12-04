@@ -15,7 +15,7 @@ public class OrderController {
 
     private final OrderService service;
 
-    public ResponseEntity create(@RequestBody OrderRequest dto) {
+    public ResponseEntity save(@RequestBody OrderRequest request) {
         return null;
 
     }
