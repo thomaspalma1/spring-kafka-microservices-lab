@@ -56,7 +56,7 @@ public class ProductController {
     @ApiResponse(responseCode = "404",
                  description = "Product not found",
                  content = @Content)
-    public ResponseEntity<Product> getData (@Parameter(description = "Product id") @PathVariable("id")Long id){
+    public ResponseEntity<Product> findProduct (@Parameter(description = "Product id") @PathVariable("id")Long id){
         return service
             .findProduct(id)
             .map(ResponseEntity::ok)

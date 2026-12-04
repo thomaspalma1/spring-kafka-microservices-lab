@@ -18,8 +18,8 @@ public class CustomerService {
         return repository.save(customer);
     }
 
-    public Optional<Customer> findCustomer(Long costumerId) {
-        return repository.findById(costumerId);
+    public Optional<Customer> findCustomer(Long customerId) {
+        return repository.findById(customerId);
     }
 
 }

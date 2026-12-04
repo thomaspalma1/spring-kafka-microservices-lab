@@ -57,7 +57,7 @@ public class CustomerController {
     @ApiResponse(responseCode = "404",
                  description = "Customer not found",
                  content = @Content)
-    public ResponseEntity<Customer> getData(@Parameter(description = "Customer id") @PathVariable("id") Long id) {
+    public ResponseEntity<Customer> findCustomer(@Parameter(description = "Customer id") @PathVariable("id") Long id) {
         return service
                 .findCustomer(id)
                 .map(ResponseEntity::ok)
