@@ -3,7 +3,7 @@ package io.github.thomaspalma1.octsoc.orders.model;
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
 
-import io.github.thomaspalma1.octsoc.orders.enums.StatusOrder;
+import io.github.thomaspalma1.octsoc.orders.enums.OrderStatus;
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.EnumType;
@@ -44,7 +44,7 @@ public class Order {
     @Enumerated(EnumType.STRING)
     @Column(name = "status",
             length = 20)
-    private StatusOrder status;
+    private OrderStatus status;
 
     @Column(name = "total",
             nullable = false,
